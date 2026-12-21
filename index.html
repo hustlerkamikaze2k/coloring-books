@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>BlackSheep Coloring Books</title>
+<meta name="description" content="Coloring book pages from BlackSheepStudios. Browse by shelf, view full size, and download to print and color.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="topbar">
+  <a class="logo" href="#/"><span class="green">BLACKSHEEP</span> <span class="blue">COLORING BOOKS</span></a>
+  <span class="top-sub">Print them. Color them. Make them yours.</span>
+  <span class="label shine" id="page-count"></span>
+</header>
+<div class="layout">
+  <aside class="sidebar">
+    <div class="side-title">Coloring Shelves</div>
+    <nav id="shelves" aria-label="Shelves"></nav>
+    <div class="side-links">
+      <a href="#/">&#8592; All shelves</a>
+      <a href="https://hustlerkamikaze2k.github.io/Blacksheepstudios/wiki/">DuskHaven&#8211;AfterGlow Wiki</a>
+    </div>
+    <p class="side-note">Every page opens full size with a download button and caption space underneath. New pages land shelf by shelf.</p>
+  </aside>
+  <main class="article" id="app" aria-live="polite"></main>
+</div>
+<footer class="art-foot">
+  <p><span class="green">BlackSheepStudios</span> coloring pages &#8212; where worlds collide, in black and white, until you color them.</p>
+</footer>
+<script src="data/manifest.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
